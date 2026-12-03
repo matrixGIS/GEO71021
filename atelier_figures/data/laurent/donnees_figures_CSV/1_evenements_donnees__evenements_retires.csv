@@ -1,0 +1,4 @@
+debut_utc,D_h,P_mm,Imax_mmh,raison
+2004-09-29 06:00:00,1,346.4,346.4,Imax ≥ IMAX_PLAUSIBLE (40 mm/h) : erreur de mesure probable
+2005-10-07 20:00:00,1,306.0,306.0,Imax ≥ IMAX_PLAUSIBLE (40 mm/h) : erreur de mesure probable
+2011-08-23 21:00:00,1,225.6,225.6,Imax ≥ IMAX_PLAUSIBLE (40 mm/h) : erreur de mesure probable

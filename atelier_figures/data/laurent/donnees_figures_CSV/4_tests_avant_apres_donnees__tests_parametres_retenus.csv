@@ -1,0 +1,7 @@
+DEBUT_REFERENCE,TEST_TAUX,annees_avant,annees_apres,taux_avant,taux_apres,rapport,p
+2004,poisson,13,9,2.846,1.889,0.664,0.169
+2004,mann-whitney,13,9,2.846,1.889,0.664,0.247
+2008,poisson,9,9,2.333,1.889,0.81,0.627
+2008,mann-whitney,9,9,2.333,1.889,0.81,0.555
+2013,poisson,4,9,1.5,1.889,1.259,0.822
+2013,mann-whitney,4,9,1.5,1.889,1.259,0.937

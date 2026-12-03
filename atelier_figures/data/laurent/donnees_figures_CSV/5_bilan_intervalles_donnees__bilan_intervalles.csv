@@ -1,0 +1,7 @@
+intervalle,debut,fin,periode,annees,depassements,depassements_par_an,pluie_mm_par_an,debit_max_m3s,date_debit_max,jours_Q_sup_10_m3s,jours_Q_sup_Q2_Gumbel,jours_Q_sup_10_par_an,debit_manquant_pct,graphique_principal
+LiDAR 2013 → ortho 2015,2013-10-29,2015-09-21,avant le pont,1.89,2,1.06,794,14.4,2014-05-11,23,0,12.1,0.0,True
+ortho 2015 → pont,2015-09-21,2017-09-12,avant le pont,1.98,4,2.02,936,22.57,2017-05-03,26,7,13.2,5.5,True
+pont → LiDAR 2019,2017-09-12,2019-10-27,après le pont,2.12,6,2.83,944,27.16,2018-04-28,29,7,13.7,5.8,True
+LiDAR 2019 → ortho 2022,2019-10-27,2022-05-20,après le pont,2.56,5,1.95,861,18.75,2021-04-28,19,1,7.4,0.0,True
+LiDAR 2013 → LiDAR 2019,2013-10-29,2019-10-27,chevauche le pont,5.99,12,2.0,894,27.16,2018-04-28,78,14,13.0,3.8,False
+ortho 2015 → ortho 2022,2015-09-21,2022-05-20,chevauche le pont,6.66,15,2.25,910,27.16,2018-04-28,74,15,11.1,3.5,False

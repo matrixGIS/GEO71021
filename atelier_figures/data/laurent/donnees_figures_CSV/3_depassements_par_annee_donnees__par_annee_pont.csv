@@ -1,0 +1,23 @@
+annee_pont,debut_annee,fin_annee,n_evenements,n_depassements,P_evenements_mm,periode,dans_reference_2008
+2004,2004-09-12,2005-09-11,60,4,521.0,avant le pont,False
+2005,2005-09-12,2006-09-11,73,1,507.5,avant le pont,False
+2006,2006-09-12,2007-09-11,60,6,713.3,avant le pont,False
+2007,2007-09-12,2008-09-11,60,5,624.0,avant le pont,False
+2008,2008-09-12,2009-09-11,59,2,478.7,avant le pont,True
+2009,2009-09-12,2010-09-11,67,5,697.5,avant le pont,True
+2010,2010-09-12,2011-09-11,67,5,922.8,avant le pont,True
+2011,2011-09-12,2012-09-11,50,1,408.9,avant le pont,True
+2012,2012-09-12,2013-09-11,59,2,660.8,avant le pont,True
+2013,2013-09-12,2014-09-11,57,1,393.4,avant le pont,True
+2014,2014-09-12,2015-09-11,63,1,475.4,avant le pont,True
+2015,2015-09-12,2016-09-11,68,2,691.7,avant le pont,True
+2016,2016-09-12,2017-09-11,65,2,524.8,avant le pont,True
+2017,2017-09-12,2018-09-11,50,5,522.6,après le pont,True
+2018,2018-09-12,2019-09-11,58,1,497.3,après le pont,True
+2019,2019-09-12,2020-09-11,50,2,449.5,après le pont,True
+2020,2020-09-12,2021-09-11,56,3,561.6,après le pont,True
+2021,2021-09-12,2022-09-11,63,0,490.6,après le pont,True
+2022,2022-09-12,2023-09-11,51,0,498.8,après le pont,True
+2023,2023-09-12,2024-09-11,52,2,386.1,après le pont,True
+2024,2024-09-12,2025-09-11,50,4,593.3,après le pont,True
+2025,2025-09-12,2026-09-11,50,0,387.0,après le pont,True

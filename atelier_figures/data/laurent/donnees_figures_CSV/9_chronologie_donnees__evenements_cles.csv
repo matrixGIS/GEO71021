@@ -1,0 +1,14 @@
+date,type,etiquette,source
+2008-04-30,crue,Crue annuelle max. 34.78 m³/s,Neigette_021916_quotidien.csv
+2011-05-05,crue,Crue annuelle max. 28.63 m³/s,Neigette_021916_quotidien.csv
+2013-10-29,image,LiDAR 2013,Forêt ouverte (MRNF)
+2015-09-21,image,Orthophoto 2015,fournie au cours
+2017-05-03,crue,Crue annuelle max. 22.57 m³/s,Neigette_021916_quotidien.csv
+2017-08-04,lacune,Début lacune de débits (travaux),Neigette_021916_quotidien.csv
+2017-09-12,pont,Remplacement du pont couvert,notebook Partie2_evenements
+2017-10-26,lacune,Fin lacune de débits,Neigette_021916_quotidien.csv
+2018-04-28,crue,Crue annuelle max. 27.16 m³/s,Neigette_021916_quotidien.csv
+2019-10-27,image,LiDAR 2019,Forêt ouverte (MRNF)
+2021-07-20,donnees,Rupture PaP : premières heures < 1 mm,PaP_7056068_horaire.csv
+2022-05-20,image,Orthophoto 2022,fournie au cours
+2025-05-08,crue,Crue annuelle max. 24.97 m³/s,Neigette_021916_quotidien.csv

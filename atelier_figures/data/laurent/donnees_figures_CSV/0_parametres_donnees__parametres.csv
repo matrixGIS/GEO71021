@@ -1,0 +1,11 @@
+parametre,valeur,unite,role
+SEC,12,h,Heures sans pluie séparant deux événements
+PMIN,0.5,mm,Heures ≤ PMIN traitées comme sèches pour la délimitation
+T_PLUIE,2,°C,Température moyenne minimale d'un événement de pluie
+IMAX_PLAUSIBLE,40,mm/h,"Pluie horaire max. plausible; au-delà, événement retiré"
+DEBUT_REFERENCE,2008,année,Début de la période « avant »
+TEST_TAUX,mann-whitney,,Test de comparaison des taux (comptes annuels)
+SEUIL_a,10.5,,"I = a·D^b (Boulet et al., 2022)"
+SEUIL_b,-0.58,,"I = a·D^b (Boulet et al., 2022)"
+DATE_PONT,2017-09-12,,Remplacement du pont couvert
+Q2_Gumbel_prelim,17.59,m³/s,"Débit de récurrence 2 ans, ajustement préliminaire (fichier 6)"
