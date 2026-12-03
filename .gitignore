@@ -2,3 +2,11 @@
 __pycache__/
 *_CORRIGE.ipynb
 *_EXEMPLE.ipynb
+
+# Atelier : on ne publie que les deux notebooks, les données et l'aide-mémoire
+atelier_figures/*
+!atelier_figures/atelier_figures.ipynb
+!atelier_figures/atelier_figures_CORRIGE.ipynb
+!atelier_figures/aide_memoire.pdf
+!atelier_figures/data/
+!atelier_figures/README.md
